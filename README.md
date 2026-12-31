@@ -28,6 +28,9 @@
 A public showcase of the quasarlab homelab: infrastructure-as-code, GitOps,
 observability, and the lessons learned while running it.
 
+Incident reports, runbooks, and decision records are on the docs site:
+[docs.herro.me](https://docs.herro.me/?utm_campaign=github-portfolio).
+
 ## About me
 
 Infrastructure and platform engineer focused on identity and access,
